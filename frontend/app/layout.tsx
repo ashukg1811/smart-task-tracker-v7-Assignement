@@ -1,8 +1,13 @@
+import { createRoot } from 'react-dom/client';
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body style={{ fontFamily: 'ui-sans-serif, system-ui', margin: 0, padding: 16 }}>
-        <h1>Smart Task Tracker</h1>
+      <head>
+        <link href="/styles/globals.css" rel="stylesheet" />
+      </head>
+      <body className="font-sans bg-gray-50 min-h-screen">
+        <h1 className="text-2xl font-bold text-center py-4">Smart Task Tracker</h1>
         {children}
       </body>
     </html>
